@@ -1,0 +1,60 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    background: #123d24;
+}
+
+canvas {
+    display: block;
+}
+
+#hud {
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    right: 15px;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    font-size: 20px;
+    z-index: 2;
+}
+
+#menu {
+    position: fixed;
+    inset: 0;
+    background: #0009;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+    z-index: 5;
+}
+
+h1 {
+    color: gold;
+    font-size: 45px;
+}
+
+button {
+    padding: 15px 35px;
+    border: none;
+    border-radius: 30px;
+    background: gold;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#menu p {
+    font-size: 14px;
+}
